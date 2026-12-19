@@ -1,0 +1,13 @@
+[project]
+name = "tra-time-space-diagram"
+version = "1.3.9"
+description = "Convert Taiwan Railway (TRA) JSON timetables into SVG time-space diagrams"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "beautifulsoup4==4.12.3",
+    "numpy",
+    "pandas==2.2.2",
+    "requests",
+    "urllib3",
+]

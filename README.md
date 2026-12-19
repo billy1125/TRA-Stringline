@@ -3,7 +3,7 @@
 > **Taiwan Railway (TRA) Time-Space Diagram / Train Graph Generator** — a Python tool that converts Taiwan Railways Administration open-data JSON timetables into scalable SVG railway diagrams（將台鐵公開資料 JSON 時刻表轉換為 SVG 鐵路運行圖）。
 
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Python](https://img.shields.io/badge/Python-3.12%2B-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.12-blue.svg)
 ![Version](https://img.shields.io/badge/version-1.3.9-orange.svg)
 ![Output](https://img.shields.io/badge/output-SVG-ff69b4.svg)
 ![Data](https://img.shields.io/badge/data-TRA%20Open%20Data-lightgrey.svg)
@@ -72,6 +72,27 @@
 進度條程式碼則採用 Vladimir Ignatev 所設計的[程式](https://gist.github.com/davincif/3e1cb5ef1c4007d4f5ca690d68db8e7b)。svg 繪圖部分程式感謝 [nedwu](https://github.com/nedwu)的啟發，並且參考其[專案部分程式碼](https://github.com/nedwu/TRAOpenDataDiagramer)。
 
 > 以上套件為主要開發環境，若您採用非相同版本之 Python 與套件，執行上有任何錯誤歡迎交流。
+
+### 建議使用 uv 建立執行環境
+
+建議以 [uv](https://docs.astral.sh/uv/) 建立執行環境。uv 是 Python 的套件與環境管理工具，會依照專案內的 `pyproject.toml` 與 `uv.lock`，安裝與開發環境相同的套件版本，並且與電腦中其他 Python 專案分開。
+
+1. 依照 [uv 官方說明](https://docs.astral.sh/uv/getting-started/installation/)安裝 uv。
+2. 在本程式的檔案夾中執行以下語法，uv 會建立 `.venv` 檔案夾並安裝所需套件。若電腦中沒有 Python 3.12，uv 會自動下載。
+
+```
+$ uv sync
+```
+
+3. 之後在指令前加上 `uv run` 即可執行，不需要另外啟動虛擬環境，例如：
+
+```
+$ uv run python batch.py
+```
+
+以下說明中的 `python` 指令，都可以用相同方式改為 `uv run python`。
+
+> `pyproject.toml` 將 Python 限定為 3.12，因為 Pandas 2.2.2 沒有提供 Python 3.13 以上版本的預先編譯安裝檔。
 
 ## 🚀 使用方法
 

@@ -49,7 +49,7 @@ def main (argv_select_trains, argv_website_svg_location, argv_json_location, arg
                 print(f"目前進行日期「{file_date}」轉檔。\n")            
                 
                 file_name = file_date + ".json"
-                all_trains_json = rtj.find_trains(rtj.read_json(file_name), argv_select_trains)  # 讀取 JSON 檔案，可選擇特定車次(argv_select_trains)         
+                all_trains_json = rtj.find_trains(rtj.read_json(file_name, argv_json_location), argv_select_trains)  # 讀取 JSON 檔案，可選擇特定車次(argv_select_trains)
                 
                 count = 0
                 all_trains_data = []                 

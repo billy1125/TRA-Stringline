@@ -1,9 +1,10 @@
 import json
+import os
 # from collections import namedtuple
 
 # 讀取台鐵JSON
-def read_json(filename):
-    with open('JSON/' + filename, 'r', encoding='utf8') as data_file:
+def read_json(filename, json_folder='JSON'):
+    with open(os.path.join(json_folder, filename), 'r', encoding='utf8') as data_file:
         data = json.load(data_file)
 
     return data
